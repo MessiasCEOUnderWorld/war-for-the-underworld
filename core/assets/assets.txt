@@ -1,0 +1,648 @@
+.gitkeep
+backgrounds/account_edit_bg.jpg
+backgrounds/background_nova_conta.jpg
+backgrounds/character_bg.jpg
+backgrounds/dreamina-2025-09-17-2810-Dark fantasy illustrated background, ins....jpeg
+backgrounds/login_bg.jpg
+backgrounds/menu_bg.jpg
+fonts/NotoSans-Bold.ttf
+fonts/NotoSans-Regular.ttf
+fonts/Noto_Sans.zip
+fonts/consolab.ttf
+fonts/consolai.ttf
+fonts/consolas.ttf
+fonts/consolaz.ttf
+icons/classes/archer.png
+icons/classes/mage.png
+icons/classes/warrior.png
+icons/confirm.png
+icons/discord.png
+icons/facebook.png
+icons/gear.png
+icons/gender/female.png
+icons/gender/male.png
+icons/instagram.png
+icons/races/anao_da_rocha.png
+icons/races/centauro_da_penumbra.png
+icons/races/default.png
+icons/races/demonio_abissal.png
+icons/races/elfo_da_luz.png
+icons/races/elfo_negro.png
+icons/races/gnomo_luminar.png
+icons/races/goblin_da_profundeza.png
+icons/races/halfling.png
+icons/races/humano.png
+icons/races/morto_vivo.png
+icons/races/orc_abissal.png
+icons/races/troll_da_caverna.png
+icons/youtube.png
+imagens/equipamentos/aljavas/aljava_velha.png
+imagens/equipamentos/amuletos/colar_cobre.png
+imagens/equipamentos/amuletos/colar_ferro.png
+imagens/equipamentos/aneis/anel_cobre.png
+imagens/equipamentos/aneis/anel_ferro.png
+imagens/equipamentos/armaduras/Arqueiros/armadura_couro_leve.png
+imagens/equipamentos/armaduras/Guerreiros/armadura_enferrujada.png
+imagens/equipamentos/armaduras/Guerreiros/armadura_ferro_enferrujada.png
+imagens/equipamentos/armaduras/Magos/camiseta_tecido.png
+imagens/equipamentos/armas/arcos e bestas/arco_curto.png
+imagens/equipamentos/armas/arcos e bestas/arco_velho.png
+imagens/equipamentos/armas/cajados e varinhas/cajado_arcano.png
+imagens/equipamentos/armas/cajados e varinhas/cajado_madeira.png
+imagens/equipamentos/armas/cajados e varinhas/cajado_simples.png
+imagens/equipamentos/armas/espadas/espada_treino.png
+imagens/equipamentos/botas/arqueiros/bota_cacador.png
+imagens/equipamentos/botas/guerreiros/bota_ferro_enferrujada.png
+imagens/equipamentos/botas/todos/bota_couro_simples.png
+imagens/equipamentos/calças/arqueiros/calca_couro_batido.png
+imagens/equipamentos/calças/guerreiros/calca_enferrujada.png
+imagens/equipamentos/calças/magos/calca_tecido.png
+imagens/equipamentos/capacetes/arqueiros/capacete_couro_rigido.png
+imagens/equipamentos/capacetes/guerreiros/capacete_enferrujado.png
+imagens/equipamentos/capacetes/guerreiros/elmo_ferro_enferrujado.png
+imagens/equipamentos/capacetes/magos/capuz_tecido.png
+imagens/equipamentos/cintos/arqueiros/cinto_couro.png
+imagens/equipamentos/cintos/guerreiros/cinto_enferrujado.png
+imagens/equipamentos/cintos/guerreiros/cinto_ferro_enferrujado.png
+imagens/equipamentos/cintos/magos/cinto_pano.png
+imagens/equipamentos/escudos/guerreiros/escudo_madeira.png
+imagens/equipamentos/escudos/magos/grimorio_sombras.png
+imagens/equipamentos/escudos/magos/livro_antigo.png
+imagens/equipamentos/escudos/magos/tomo_arcano.png
+imagens/equipamentos/luvas/arqueiros/luvas_couro.png
+imagens/equipamentos/luvas/guerreiros/luvas_ferro_enferrujadas.png
+imagens/itens/chaves/chave_porao.png
+imagens/itens/consumiveis/pocao_basica_vida.png
+imagens/itens/materiais/Ampulheta Mágica.png
+imagens/itens/materiais/Ampulheta.png
+imagens/itens/materiais/Estatueta Antiga.png
+imagens/itens/materiais/Fragmento de Ossos.png
+imagens/itens/materiais/Herbário Básico.png
+imagens/itens/materiais/Livro de Anotações.png
+imagens/itens/materiais/Ossada Pequena.png
+imagens/itens/materiais/Pedaço de Osso.png
+imagens/itens/materiais/Pedra Rúnica.png
+imagens/itens/materiais/Pergaminho em Branco.png
+imagens/itens/materiais/Redoma de Vidro.png
+imagens/itens/materiais/cauda_rato.png
+imagens/monstros/ratos/rato.png
+lights.atlas
+lights.png
+mapas/Nexus.tmx
+mapas/Nexus.txt
+mapas/mapa json - 2.txt
+mapas/mapa json.txt
+mapas/teste1.json
+mapas/teste1.tmx
+mapas/teste2.tmx
+mapas/tutorial.tmx
+personagens/anao_da_rocha/arqueiro_feminino.png
+personagens/anao_da_rocha/arqueiro_masculino.png
+personagens/anao_da_rocha/guerreiro_feminino.png
+personagens/anao_da_rocha/guerreiro_masculino.png
+personagens/anao_da_rocha/mago_feminino.png
+personagens/anao_da_rocha/mago_masculino.png
+personagens/centauro_da_penumbra/arqueiro_feminino.png
+personagens/centauro_da_penumbra/arqueiro_masculino.png
+personagens/centauro_da_penumbra/guerreiro_feminino.png
+personagens/centauro_da_penumbra/guerreiro_masculino.png
+personagens/centauro_da_penumbra/mago_feminino.png
+personagens/centauro_da_penumbra/mago_masculino.png
+personagens/default.png
+personagens/demonio_abissal/arqueiro_feminino.png
+personagens/demonio_abissal/arqueiro_masculino.png
+personagens/demonio_abissal/guerreiro_feminino.png
+personagens/demonio_abissal/guerreiro_masculino.png
+personagens/demonio_abissal/mago_feminino.png
+personagens/demonio_abissal/mago_masculino.png
+personagens/elfo_da_luz/arqueiro_feminino.png
+personagens/elfo_da_luz/arqueiro_masculino.png
+personagens/elfo_da_luz/guerreiro_feminino.png
+personagens/elfo_da_luz/guerreiro_masculino.png
+personagens/elfo_da_luz/mago_feminino.png
+personagens/elfo_da_luz/mago_masculino.png
+personagens/elfo_negro/arqueiro_feminino.png
+personagens/elfo_negro/arqueiro_masculino.png
+personagens/elfo_negro/guerreiro_feminino.png
+personagens/elfo_negro/guerreiro_masculino.png
+personagens/elfo_negro/mago_feminino.png
+personagens/elfo_negro/mago_masculino.png
+personagens/gm/Grand Master.png
+personagens/gm/gm.png
+personagens/gnomo_luminar/arqueiro_feminino.png
+personagens/gnomo_luminar/arqueiro_masculino.png
+personagens/gnomo_luminar/guerreiro_feminino.png
+personagens/gnomo_luminar/guerreiro_masculino.png
+personagens/gnomo_luminar/mago_feminino.png
+personagens/gnomo_luminar/mago_masculino.png
+personagens/goblin_da_profundeza/arqueiro_feminino.png
+personagens/goblin_da_profundeza/arqueiro_masculino.png
+personagens/goblin_da_profundeza/guerreiro_feminino.png
+personagens/goblin_da_profundeza/guerreiro_masculino.png
+personagens/goblin_da_profundeza/mago_feminino.png
+personagens/goblin_da_profundeza/mago_masculino.png
+personagens/halfling/arqueiro_feminino.png
+personagens/halfling/arqueiro_masculino.png
+personagens/halfling/guerreiro_feminino.png
+personagens/halfling/guerreiro_masculino.png
+personagens/halfling/mago_feminino.png
+personagens/halfling/mago_masculino.png
+personagens/humano/arqueiro_feminino.png
+personagens/humano/arqueiro_masculino.png
+personagens/humano/guerreiro_feminino.png
+personagens/humano/guerreiro_masculino.png
+personagens/humano/mago_feminino.png
+personagens/humano/mago_masculino.png
+personagens/morto_vivo/arqueiro_feminino.png
+personagens/morto_vivo/arqueiro_masculino.png
+personagens/morto_vivo/guerreiro_feminino.png
+personagens/morto_vivo/guerreiro_masculino.png
+personagens/morto_vivo/mago_feminino.png
+personagens/morto_vivo/mago_masculino.png
+personagens/orc_abissal/arqueiro_feminino.png
+personagens/orc_abissal/arqueiro_masculino.png
+personagens/orc_abissal/guerreiro_feminino.png
+personagens/orc_abissal/guerreiro_masculino.png
+personagens/orc_abissal/mago_feminino.png
+personagens/orc_abissal/mago_masculino.png
+personagens/troll_da_caverna/arqueiro_feminino.png
+personagens/troll_da_caverna/arqueiro_masculino.png
+personagens/troll_da_caverna/guerreiro_feminino.png
+personagens/troll_da_caverna/guerreiro_masculino.png
+personagens/troll_da_caverna/mago_feminino.png
+personagens/troll_da_caverna/mago_masculino.png
+portrait/humano_warrior_masculino.png
+previews/anao_warrior.mp4
+previews/centauro_warrior.mp4
+previews/demonio_warrior.mp4
+previews/elfo_luz_warrior.mp4
+sounds/cave_ambience.ogg
+sounds/welcome_voice.ogg
+sprites/creatures/Aranha de Cristal.png
+sprites/creatures/Besouro de Caverna.png
+sprites/creatures/Espírito Fraco.png
+sprites/creatures/Espírito da Caverna.png
+sprites/creatures/Esqueleto Enferrujado.png
+sprites/creatures/Fungo Saltador.png
+sprites/creatures/Golem de Cogumelo.png
+sprites/creatures/Golem de Minério.png
+sprites/creatures/Guardião de Raiz Viva.png
+sprites/creatures/Larva Corrompida.jpeg
+sprites/creatures/Morcego de Pedra.png
+sprites/creatures/Rato de Pedra.png
+sprites/creatures/Sanguessuga das Sombras.png
+sprites/creatures/Sentinela de Raiz.png
+sprites/creatures/rato.png
+sprites/npcs/velho anciao.png
+tilesets/128x128/2DPIXX - Free Assets - Dungeon Tileset (Size_ 128x128 _ Isometric).png
+tilesets/128x128/Animal/Animal_01-128x128.png
+tilesets/128x128/Animal/Animal_02-128x128.png
+tilesets/128x128/Animal/Animal_03-128x128.png
+tilesets/128x128/Animal/Animal_04-128x128.png
+tilesets/128x128/Animal/Animal_05-128x128.png
+tilesets/128x128/Animal/Animal_06-128x128.png
+tilesets/128x128/Animal/Animal_07-128x128.png
+tilesets/128x128/Animal/Animal_08-128x128.png
+tilesets/128x128/Animal/Animal_09-128x128.png
+tilesets/128x128/Animal/Animal_10-128x128.png
+tilesets/128x128/Animal/Animal_11-128x128.png
+tilesets/128x128/Animal/Animal_12-128x128.png
+tilesets/128x128/Animal/Animal_13-128x128.png
+tilesets/128x128/Animal/Animal_14-128x128.png
+tilesets/128x128/Animal/Animal_15-128x128.png
+tilesets/128x128/Animal/Animal_16-128x128.png
+tilesets/128x128/Animal/Animal_17-128x128.png
+tilesets/128x128/Animal/Animal_18-128x128.png
+tilesets/128x128/Animal/Animal_19-128x128.png
+tilesets/128x128/Animal/Animal_20-128x128.png
+tilesets/128x128/Animal/Animal_21-128x128.png
+tilesets/128x128/Animal/Animal_22-128x128.png
+tilesets/128x128/Animal/Animal_23-128x128.png
+tilesets/128x128/Animal/Animal_24-128x128.png
+tilesets/128x128/Box/Box_01-128x128.png
+tilesets/128x128/Box/Box_02-128x128.png
+tilesets/128x128/Box/Box_03-128x128.png
+tilesets/128x128/Box/Box_04-128x128.png
+tilesets/128x128/Box/Box_05-128x128.png
+tilesets/128x128/Box/Box_06-128x128.png
+tilesets/128x128/Box/Box_07-128x128.png
+tilesets/128x128/Box/Box_08-128x128.png
+tilesets/128x128/Box/Box_09-128x128.png
+tilesets/128x128/Box/Box_10-128x128.png
+tilesets/128x128/Box/Box_11-128x128.png
+tilesets/128x128/Box/Box_12-128x128.png
+tilesets/128x128/Box/Box_13-128x128.png
+tilesets/128x128/Box/Box_14-128x128.png
+tilesets/128x128/Box/Box_15-128x128.png
+tilesets/128x128/Box/Box_16-128x128.png
+tilesets/128x128/Box/Box_17-128x128.png
+tilesets/128x128/Box/Box_18-128x128.png
+tilesets/128x128/Box/Box_19-128x128.png
+tilesets/128x128/Box/Box_20-128x128.png
+tilesets/128x128/Box/Box_21-128x128.png
+tilesets/128x128/Box/Box_22-128x128.png
+tilesets/128x128/Box/Box_23-128x128.png
+tilesets/128x128/Box/Box_24-128x128.png
+tilesets/128x128/Boxes/Crates - Metal 128x128.png
+tilesets/128x128/Boxes/Crates - Metal 64x64.png
+tilesets/128x128/Boxes/Crates - Wood 128x128.png
+tilesets/128x128/Boxes/Crates - Wood 64x64.png
+tilesets/128x128/Boxes/Tiled Tsx/Crate - Metal 128x128.tsx
+tilesets/128x128/Boxes/Tiled Tsx/Crates - Metal 64x64.tsx
+tilesets/128x128/Boxes/Tiled Tsx/Crates - Wood 128x128.tsx
+tilesets/128x128/Boxes/Tiled Tsx/Crates - Wood 64x64.tsx
+tilesets/128x128/Cloth/Cloth_01-128x128.png
+tilesets/128x128/Cloth/Cloth_02-128x128.png
+tilesets/128x128/Cloth/Cloth_03-128x128.png
+tilesets/128x128/Cloth/Cloth_04-128x128.png
+tilesets/128x128/Cloth/Cloth_05-128x128.png
+tilesets/128x128/Cloth/Cloth_06-128x128.png
+tilesets/128x128/Cloth/Cloth_07-128x128.png
+tilesets/128x128/Cloth/Cloth_08-128x128.png
+tilesets/128x128/Cloth/Cloth_09-128x128.png
+tilesets/128x128/Cloth/Cloth_10-128x128.png
+tilesets/128x128/Cloth/Cloth_11-128x128.png
+tilesets/128x128/Cloth/Cloth_12-128x128.png
+tilesets/128x128/Cloth/Cloth_13-128x128.png
+tilesets/128x128/Cloth/Cloth_14-128x128.png
+tilesets/128x128/Cloth/Cloth_15-128x128.png
+tilesets/128x128/Cloth/Cloth_16-128x128.png
+tilesets/128x128/Cloth/Cloth_17-128x128.png
+tilesets/128x128/Cloth/Cloth_18-128x128.png
+tilesets/128x128/Cloth/Cloth_19-128x128.png
+tilesets/128x128/Cloth/Cloth_20-128x128.png
+tilesets/128x128/Cloth/Cloth_21-128x128.png
+tilesets/128x128/Cloth/Cloth_22-128x128.png
+tilesets/128x128/Cloth/Cloth_23-128x128.png
+tilesets/128x128/Cloth/Cloth_24-128x128.png
+tilesets/128x128/Copings/256x128.tmx
+tilesets/128x128/Copings/Copings - Stone 1 128x128.png
+tilesets/128x128/Copings/Copings - Stone 1 128x128.tsx
+tilesets/128x128/Copings/Copings - Stone 1 64x64.png
+tilesets/128x128/Elements/Elements_01-128x128.png
+tilesets/128x128/Elements/Elements_02-128x128.png
+tilesets/128x128/Elements/Elements_03-128x128.png
+tilesets/128x128/Elements/Elements_04-128x128.png
+tilesets/128x128/Elements/Elements_05-128x128.png
+tilesets/128x128/Elements/Elements_06-128x128.png
+tilesets/128x128/Elements/Elements_07-128x128.png
+tilesets/128x128/Elements/Elements_08-128x128.png
+tilesets/128x128/Elements/Elements_09-128x128.png
+tilesets/128x128/Elements/Elements_10-128x128.png
+tilesets/128x128/Elements/Elements_11-128x128.png
+tilesets/128x128/Elements/Elements_12-128x128.png
+tilesets/128x128/Elements/Elements_13-128x128.png
+tilesets/128x128/Elements/Elements_14-128x128.png
+tilesets/128x128/Elements/Elements_15-128x128.png
+tilesets/128x128/Elements/Elements_16-128x128.png
+tilesets/128x128/Elements/Elements_17-128x128.png
+tilesets/128x128/Elements/Elements_18-128x128.png
+tilesets/128x128/Elements/Elements_19-128x128.png
+tilesets/128x128/Elements/Elements_20-128x128.png
+tilesets/128x128/Elements/Elements_21-128x128.png
+tilesets/128x128/Elements/Elements_22-128x128.png
+tilesets/128x128/Elements/Elements_23-128x128.png
+tilesets/128x128/Elements/Elements_24-128x128.png
+tilesets/128x128/Flat 128x192/Flat_Brick_01-SE-128x192.png
+tilesets/128x128/Flat 128x192/Flat_Brick_01-SW-128x192.png
+tilesets/128x128/Flat 128x192/Flat_Brick_01_WindowA-SE-128x192.png
+tilesets/128x128/Flat 128x192/Flat_Brick_01_WindowA-SW-128x192.png
+tilesets/128x128/Flat 128x192/Flat_Brick_01_WindowB-SE-128x192.png
+tilesets/128x128/Flat 128x192/Flat_Brick_01_WindowB-SW-128x192.png
+tilesets/128x128/Flat 128x192/Flat_Stone_01-SE-128x192.png
+tilesets/128x128/Flat 128x192/Flat_Stone_01-SW-128x192.png
+tilesets/128x128/Flat 128x192/Flat_Stone_01_WindowA-SE-128x192.png
+tilesets/128x128/Flat 128x192/Flat_Stone_01_WindowA-SW-128x192.png
+tilesets/128x128/Flat 128x192/Flat_Stone_01_WindowB-SE-128x192.png
+tilesets/128x128/Flat 128x192/Flat_Stone_01_WindowB-SW-128x192.png
+tilesets/128x128/Flat 128x192/Flat_Wood_01-SE-128x192.png
+tilesets/128x128/Flat 128x192/Flat_Wood_01-SW-128x192.png
+tilesets/128x128/Flat 128x192/Flat_Wood_01_WindowA-SE-128x192.png
+tilesets/128x128/Flat 128x192/Flat_Wood_01_WindowA-SW-128x192.png
+tilesets/128x128/Flat 128x192/Flat_Wood_01_WindowB-SE-128x192.png
+tilesets/128x128/Flat 128x192/Flat_Wood_01_WindowB-SW-128x192.png
+tilesets/128x128/Gem/Gem_01-128x128.png
+tilesets/128x128/Gem/Gem_02-128x128.png
+tilesets/128x128/Gem/Gem_03-128x128.png
+tilesets/128x128/Gem/Gem_04-128x128.png
+tilesets/128x128/Gem/Gem_05-128x128.png
+tilesets/128x128/Gem/Gem_06-128x128.png
+tilesets/128x128/Gem/Gem_07-128x128.png
+tilesets/128x128/Gem/Gem_08-128x128.png
+tilesets/128x128/Gem/Gem_09-128x128.png
+tilesets/128x128/Gem/Gem_10-128x128.png
+tilesets/128x128/Gem/Gem_11-128x128.png
+tilesets/128x128/Gem/Gem_12-128x128.png
+tilesets/128x128/Gem/Gem_13-128x128.png
+tilesets/128x128/Gem/Gem_14-128x128.png
+tilesets/128x128/Gem/Gem_15-128x128.png
+tilesets/128x128/Gem/Gem_16-128x128.png
+tilesets/128x128/Gem/Gem_17-128x128.png
+tilesets/128x128/Gem/Gem_18-128x128.png
+tilesets/128x128/Gem/Gem_19-128x128.png
+tilesets/128x128/Gem/Gem_20-128x128.png
+tilesets/128x128/Gem/Gem_21-128x128.png
+tilesets/128x128/Gem/Gem_22-128x128.png
+tilesets/128x128/Gem/Gem_23-128x128.png
+tilesets/128x128/Gem/Gem_24-128x128.png
+tilesets/128x128/Grating/Grating_01-128x128.png
+tilesets/128x128/Grating/Grating_02-128x128.png
+tilesets/128x128/Grating/Grating_03-128x128.png
+tilesets/128x128/Grating/Grating_04-128x128.png
+tilesets/128x128/Grating/Grating_05-128x128.png
+tilesets/128x128/Grating/Grating_06-128x128.png
+tilesets/128x128/Grating/Grating_07-128x128.png
+tilesets/128x128/Grating/Grating_08-128x128.png
+tilesets/128x128/Grating/Grating_09-128x128.png
+tilesets/128x128/Grating/Grating_10-128x128.png
+tilesets/128x128/Grating/Grating_11-128x128.png
+tilesets/128x128/Grating/Grating_12-128x128.png
+tilesets/128x128/Grating/Grating_13-128x128.png
+tilesets/128x128/Grating/Grating_14-128x128.png
+tilesets/128x128/Grating/Grating_15-128x128.png
+tilesets/128x128/Grating/Grating_16-128x128.png
+tilesets/128x128/Grating/Grating_17-128x128.png
+tilesets/128x128/Grating/Grating_18-128x128.png
+tilesets/128x128/Grating/Grating_19-128x128.png
+tilesets/128x128/Grating/Grating_20-128x128.png
+tilesets/128x128/Grating/Grating_21-128x128.png
+tilesets/128x128/Grating/Grating_22-128x128.png
+tilesets/128x128/Grating/Grating_23-128x128.png
+tilesets/128x128/Grating/Grating_24-128x128.png
+tilesets/128x128/Large 128x128/Metal/Crates-Metal_01-L-128x128.png
+tilesets/128x128/Large 128x128/Metal/Crates-Metal_01-R-128x128.png
+tilesets/128x128/Large 128x128/Metal/Crates-Metal_02-L-128x128.png
+tilesets/128x128/Large 128x128/Metal/Crates-Metal_02-R-128x128.png
+tilesets/128x128/Large 128x128/Metal/Tiled Tsx/Crates-Metal_01-L-128x128.tsx
+tilesets/128x128/Large 128x128/Metal/Tiled Tsx/Crates-Metal_01-R-128x128.tsx
+tilesets/128x128/Large 128x128/Metal/Tiled Tsx/Crates-Metal_02-L-128x128.tsx
+tilesets/128x128/Large 128x128/Metal/Tiled Tsx/Crates-Metal_02-R-128x128.tsx
+tilesets/128x128/Large 128x128/Wood/Crates-Wood_01-L-128x128.png
+tilesets/128x128/Large 128x128/Wood/Crates-Wood_01-R-128x128.png
+tilesets/128x128/Large 128x128/Wood/Crates-Wood_02-L-128x128.png
+tilesets/128x128/Large 128x128/Wood/Crates-Wood_02-R-128x128.png
+tilesets/128x128/Large 128x128/Wood/Tiled Tsx/Crates-Wood_01-L-128x128.tsx
+tilesets/128x128/Large 128x128/Wood/Tiled Tsx/Crates-Wood_01-R-128x128.tsx
+tilesets/128x128/Large 128x128/Wood/Tiled Tsx/Crates-Wood_02-L-128x128.tsx
+tilesets/128x128/Large 128x128/Wood/Tiled Tsx/Crates-Wood_02-R-128x128.tsx
+tilesets/128x128/Metal/Metal_01-128x128.png
+tilesets/128x128/Metal/Metal_02-128x128.png
+tilesets/128x128/Metal/Metal_03-128x128.png
+tilesets/128x128/Metal/Metal_04-128x128.png
+tilesets/128x128/Metal/Metal_05-128x128.png
+tilesets/128x128/Metal/Metal_06-128x128.png
+tilesets/128x128/Metal/Metal_07-128x128.png
+tilesets/128x128/Metal/Metal_08-128x128.png
+tilesets/128x128/Metal/Metal_09-128x128.png
+tilesets/128x128/Metal/Metal_10-128x128.png
+tilesets/128x128/Metal/Metal_11-128x128.png
+tilesets/128x128/Metal/Metal_12-128x128.png
+tilesets/128x128/Metal/Metal_13-128x128.png
+tilesets/128x128/Metal/Metal_14-128x128.png
+tilesets/128x128/Metal/Metal_15-128x128.png
+tilesets/128x128/Metal/Metal_16-128x128.png
+tilesets/128x128/Metal/Metal_17-128x128.png
+tilesets/128x128/Metal/Metal_18-128x128.png
+tilesets/128x128/Metal/Metal_19-128x128.png
+tilesets/128x128/Metal/Metal_20-128x128.png
+tilesets/128x128/Metal/Metal_21-128x128.png
+tilesets/128x128/Metal/Metal_22-128x128.png
+tilesets/128x128/Metal/Metal_23-128x128.png
+tilesets/128x128/Metal/Metal_24-128x128.png
+tilesets/128x128/Stairs/Brick/Brick A - Stairs 128x128.png
+tilesets/128x128/Stairs/Brick/Brick B - Stairs 128x128.png
+tilesets/128x128/Stairs/Brick/Brick C - Stairs 128x128.png
+tilesets/128x128/Stairs/Brick/Brick D - Stairs 128x128.png
+tilesets/128x128/Stairs/Brick/Brick E - Stairs 128x128.png
+tilesets/128x128/Stairs/Brick/Brick F - Stairs 128x128.png
+tilesets/128x128/Stairs/Brick/Tiled Tsx/Brick A - Stairs 128x128.tsx
+tilesets/128x128/Stairs/Brick/Tiled Tsx/Brick B - Stairs 128x128.tsx
+tilesets/128x128/Stairs/Brick/Tiled Tsx/Brick C - Stairs 128x128.tsx
+tilesets/128x128/Stairs/Brick/Tiled Tsx/Brick D - Stairs 128x128.tsx
+tilesets/128x128/Stairs/Brick/Tiled Tsx/Brick E - Stairs 128x128.tsx
+tilesets/128x128/Stairs/Brick/Tiled Tsx/Brick F - Stairs 128x128.tsx
+tilesets/128x128/Stairs/Stone/Stone A - Stairs 128x128.png
+tilesets/128x128/Stairs/Stone/Stone B - Stairs 128x128.png
+tilesets/128x128/Stairs/Stone/Stone C - Stairs 128x128.png
+tilesets/128x128/Stairs/Stone/Stone D - Stairs 128x128.png
+tilesets/128x128/Stairs/Stone/Stone E - Stairs 128x128.png
+tilesets/128x128/Stairs/Stone/Stone F - Stairs 128x128.png
+tilesets/128x128/Stairs/Stone/Tiled Tsx/Stone A - Stairs 128x128.tsx
+tilesets/128x128/Stairs/Stone/Tiled Tsx/Stone B - Stairs 128x128.tsx
+tilesets/128x128/Stairs/Stone/Tiled Tsx/Stone C - Stairs 128x128.tsx
+tilesets/128x128/Stairs/Stone/Tiled Tsx/Stone D - Stairs 128x128.tsx
+tilesets/128x128/Stairs/Stone/Tiled Tsx/Stone E - Stairs 128x128.tsx
+tilesets/128x128/Stairs/Stone/Tiled Tsx/Stone F - Stairs 128x128.tsx
+tilesets/128x128/Stairs/Wood/Tiled Tsx/Wood A - Stairs 128x128.tsx
+tilesets/128x128/Stairs/Wood/Tiled Tsx/Wood B - Stairs 128x128.tsx
+tilesets/128x128/Stairs/Wood/Tiled Tsx/Wood C - Stairs 128x128.tsx
+tilesets/128x128/Stairs/Wood/Tiled Tsx/Wood D - Stairs 128x128.tsx
+tilesets/128x128/Stairs/Wood/Tiled Tsx/Wood E - Stairs 128x128.tsx
+tilesets/128x128/Stairs/Wood/Tiled Tsx/Wood F - Stairs 128x128.tsx
+tilesets/128x128/Stairs/Wood/Wood A - Stairs 128x128.png
+tilesets/128x128/Stairs/Wood/Wood B - Stairs 128x128.png
+tilesets/128x128/Stairs/Wood/Wood C - Stairs 128x128.png
+tilesets/128x128/Stairs/Wood/Wood D - Stairs 128x128.png
+tilesets/128x128/Stairs/Wood/Wood E - Stairs 128x128.png
+tilesets/128x128/Stairs/Wood/Wood F - Stairs 128x128.png
+tilesets/128x128/Stone/Stone_01-128x128.png
+tilesets/128x128/Stone/Stone_02-128x128.png
+tilesets/128x128/Stone/Stone_03-128x128.png
+tilesets/128x128/Stone/Stone_04-128x128.png
+tilesets/128x128/Stone/Stone_05-128x128.png
+tilesets/128x128/Stone/Stone_06-128x128.png
+tilesets/128x128/Stone/Stone_07-128x128.png
+tilesets/128x128/Stone/Stone_08-128x128.png
+tilesets/128x128/Stone/Stone_09-128x128.png
+tilesets/128x128/Stone/Stone_10-128x128.png
+tilesets/128x128/Stone/Stone_11-128x128.png
+tilesets/128x128/Stone/Stone_12-128x128.png
+tilesets/128x128/Stone/Stone_13-128x128.png
+tilesets/128x128/Stone/Stone_14-128x128.png
+tilesets/128x128/Stone/Stone_15-128x128.png
+tilesets/128x128/Stone/Stone_16-128x128.png
+tilesets/128x128/Stone/Stone_17-128x128.png
+tilesets/128x128/Stone/Stone_18-128x128.png
+tilesets/128x128/Stone/Stone_19-128x128.png
+tilesets/128x128/Stone/Stone_20-128x128.png
+tilesets/128x128/Stone/Stone_21-128x128.png
+tilesets/128x128/Stone/Stone_22-128x128.png
+tilesets/128x128/Stone/Stone_23-128x128.png
+tilesets/128x128/Stone/Stone_24-128x128.png
+tilesets/128x128/Temple Kit/104x80 Temple Kit.png
+tilesets/128x128/Temple Kit/Temple Kit Demo.png
+tilesets/128x128/Terrain/Terrain_01-128x128.png
+tilesets/128x128/Terrain/Terrain_02-128x128.png
+tilesets/128x128/Terrain/Terrain_03-128x128.png
+tilesets/128x128/Terrain/Terrain_04-128x128.png
+tilesets/128x128/Terrain/Terrain_05-128x128.png
+tilesets/128x128/Terrain/Terrain_06-128x128.png
+tilesets/128x128/Terrain/Terrain_07-128x128.png
+tilesets/128x128/Terrain/Terrain_08-128x128.png
+tilesets/128x128/Terrain/Terrain_09-128x128.png
+tilesets/128x128/Terrain/Terrain_10-128x128.png
+tilesets/128x128/Terrain/Terrain_11-128x128.png
+tilesets/128x128/Terrain/Terrain_12-128x128.png
+tilesets/128x128/Terrain/Terrain_13-128x128.png
+tilesets/128x128/Terrain/Terrain_14-128x128.png
+tilesets/128x128/Terrain/Terrain_15-128x128.png
+tilesets/128x128/Terrain/Terrain_16-128x128.png
+tilesets/128x128/Terrain/Terrain_17-128x128.png
+tilesets/128x128/Terrain/Terrain_18-128x128.png
+tilesets/128x128/Terrain/Terrain_19-128x128.png
+tilesets/128x128/Terrain/Terrain_20-128x128.png
+tilesets/128x128/Terrain/Terrain_21-128x128.png
+tilesets/128x128/Terrain/Terrain_22-128x128.png
+tilesets/128x128/Terrain/Terrain_23-128x128.png
+tilesets/128x128/Terrain/Terrain_24-128x128.png
+tilesets/128x128/Thick 144x200/Corner_Brick_01-SE-160x200.png
+tilesets/128x128/Thick 144x200/Corner_Brick_01-SW-160x200.png
+tilesets/128x128/Thick 144x200/Corner_Stone_01-SE-160x200.png
+tilesets/128x128/Thick 144x200/Corner_Stone_01-SW-160x200.png
+tilesets/128x128/Thick 144x200/Corner_Wood_01-SE-160x200.png
+tilesets/128x128/Thick 144x200/Corner_Wood_01-SW-160x200.png
+tilesets/128x128/Thick 144x200/Thick_Brick_01-SE-144x200.png
+tilesets/128x128/Thick 144x200/Thick_Brick_01-SW-144x200.png
+tilesets/128x128/Thick 144x200/Thick_Brick_01_WindowA-SE-144x200.png
+tilesets/128x128/Thick 144x200/Thick_Brick_01_WindowA-SW-144x200.png
+tilesets/128x128/Thick 144x200/Thick_Brick_01_WindowB-SE-144x200.png
+tilesets/128x128/Thick 144x200/Thick_Brick_01_WindowB-SW-144x200.png
+tilesets/128x128/Thick 144x200/Thick_Stone_01-SE-144x200.png
+tilesets/128x128/Thick 144x200/Thick_Stone_01-SW-144x200.png
+tilesets/128x128/Thick 144x200/Thick_Stone_01_WindowA-SE-144x200.png
+tilesets/128x128/Thick 144x200/Thick_Stone_01_WindowA-SW-144x200.png
+tilesets/128x128/Thick 144x200/Thick_Stone_01_WindowB-SE-144x200.png
+tilesets/128x128/Thick 144x200/Thick_Stone_01_WindowB-SW-144x200.png
+tilesets/128x128/Thick 144x200/Thick_Wood_01-SE-144x200.png
+tilesets/128x128/Thick 144x200/Thick_Wood_01-SW-144x200.png
+tilesets/128x128/Thick 144x200/Thick_Wood_01_WindowA-SE-144x200.png
+tilesets/128x128/Thick 144x200/Thick_Wood_01_WindowA-SW-144x200.png
+tilesets/128x128/Thick 144x200/Thick_Wood_01_WindowB-SE-144x200.png
+tilesets/128x128/Thick 144x200/Thick_Wood_01_WindowB-SW-144x200.png
+tilesets/128x128/Weave/Weave_01-128x128.png
+tilesets/128x128/Weave/Weave_02-128x128.png
+tilesets/128x128/Weave/Weave_03-128x128.png
+tilesets/128x128/Weave/Weave_04-128x128.png
+tilesets/128x128/Weave/Weave_05-128x128.png
+tilesets/128x128/Weave/Weave_06-128x128.png
+tilesets/128x128/Weave/Weave_07-128x128.png
+tilesets/128x128/Weave/Weave_08-128x128.png
+tilesets/128x128/Weave/Weave_09-128x128.png
+tilesets/128x128/Weave/Weave_10-128x128.png
+tilesets/128x128/Weave/Weave_11-128x128.png
+tilesets/128x128/Weave/Weave_12-128x128.png
+tilesets/128x128/Weave/Weave_13-128x128.png
+tilesets/128x128/Weave/Weave_14-128x128.png
+tilesets/128x128/Weave/Weave_15-128x128.png
+tilesets/128x128/Weave/Weave_16-128x128.png
+tilesets/128x128/Weave/Weave_17-128x128.png
+tilesets/128x128/Weave/Weave_18-128x128.png
+tilesets/128x128/Weave/Weave_19-128x128.png
+tilesets/128x128/Weave/Weave_20-128x128.png
+tilesets/128x128/Weave/Weave_21-128x128.png
+tilesets/128x128/Weave/Weave_22-128x128.png
+tilesets/128x128/Weave/Weave_23-128x128.png
+tilesets/128x128/Weave/Weave_24-128x128.png
+tilesets/128x128/iso_dungeon_walls_by_pfunked.png
+tilesets/Large 256x128/Exterior/Dry/Floor_Dry_01-256x128.png
+tilesets/Large 256x128/Exterior/Dry/Floor_Dry_02-256x128.png
+tilesets/Large 256x128/Exterior/Elements/Floor_Elements_01-256x128.png
+tilesets/Large 256x128/Exterior/Elements/Floor_Elements_02-256x128.png
+tilesets/Large 256x128/Exterior/Flora/Floor_Flora_01-256x128.png
+tilesets/Large 256x128/Exterior/Flora/Floor_Flora_02-256x128.png
+tilesets/Large 256x128/Exterior/Grass/Floor_Grass_01-256x128.png
+tilesets/Large 256x128/Exterior/Grass/Floor_Grass_02-256x128.png
+tilesets/Large 256x128/Exterior/Ice/Floor_Ice_01-256x128.png
+tilesets/Large 256x128/Exterior/Ice/Floor_Ice_02-256x128.png
+tilesets/Large 256x128/Exterior/Rocky/Floor_Rocky_01-256x128.png
+tilesets/Large 256x128/Exterior/Rocky/Floor_Rocky_02-256x128.png
+tilesets/Large 256x128/Exterior/Stones/Floor_Stones_01-256x128.png
+tilesets/Large 256x128/Exterior/Stones/Floor_Stones_02-256x128.png
+tilesets/Large 256x128/Flat/Overworld - Forest - Flat 256x128.png
+tilesets/Large 256x128/Flat/Overworld - Terrain 1 - Flat 256x128.png
+tilesets/Large 256x128/Flat/Overworld - Terrain 2 - Flat 256x128.png
+tilesets/Large 256x128/Flat/Overworld - Terrain 3 - Flat 256x128.png
+tilesets/Large 256x128/Flat/Overworld - Water - Flat 256x128.png
+tilesets/Large 256x128/Flat/Tiled Tsx/Overworld - Forest - Flat 256x128.tsx
+tilesets/Large 256x128/Flat/Tiled Tsx/Overworld - Terrain 1 - Flat 256x128.tsx
+tilesets/Large 256x128/Flat/Tiled Tsx/Overworld - Terrain 2 - Flat 256x128.tsx
+tilesets/Large 256x128/Flat/Tiled Tsx/Overworld - Terrain 3 - Flat 256x128.tsx
+tilesets/Large 256x128/Flat/Tiled Tsx/Overworld - Water - Flat 256x128.tsx
+tilesets/Large 256x128/Interior/Brick/Floor_Brick_01-256x128.png
+tilesets/Large 256x128/Interior/Brick/Floor_Brick_02-256x128.png
+tilesets/Large 256x128/Interior/Grill/Floor_Grill_01-256x128.png
+tilesets/Large 256x128/Interior/Grill/Floor_Grill_02-256x128.png
+tilesets/Large 256x128/Interior/Metal/Floor_Metal_01-256x128.png
+tilesets/Large 256x128/Interior/Metal/Floor_Metal_02-256x128.png
+tilesets/Large 256x128/Interior/Pattern/Floor_Pattern_01-256x128.png
+tilesets/Large 256x128/Interior/Pattern/Floor_Pattern_02-256x128.png
+tilesets/Large 256x128/Interior/Stone/Floor_Stone_01-256x128.png
+tilesets/Large 256x128/Interior/Stone/Floor_Stone_02-256x128.png
+tilesets/Large 256x128/Interior/Tile/Floor_Tile_01-256x128.png
+tilesets/Large 256x128/Interior/Tile/Floor_Tile_02-256x128.png
+tilesets/Large 256x128/Interior/Wood/Floor_Wood_01-256x128.png
+tilesets/Large 256x128/Interior/Wood/Floor_Wood_02-256x128.png
+tilesets/Large 256x128/Thick/Overworld - Forest - Thick 256x144.png
+tilesets/Large 256x128/Thick/Overworld - Terrain 1 - Thick 256x144.png
+tilesets/Large 256x128/Thick/Overworld - Terrain 2 - Thick 256x144.png
+tilesets/Large 256x128/Thick/Overworld - Terrain 3 - Thick 256x144.png
+tilesets/Large 256x128/Thick/Overworld - Water - Thick 256x144.png
+tilesets/Large 256x128/Thick/Tiled Tsx/Overworld - Forest - Thick 256x144.tsx
+tilesets/Large 256x128/Thick/Tiled Tsx/Overworld - Terrain 1 - Thick 256x144.tsx
+tilesets/Large 256x128/Thick/Tiled Tsx/Overworld - Terrain 2 - Thick 256x144.tsx
+tilesets/Large 256x128/Thick/Tiled Tsx/Overworld - Terrain 3 - Thick 256x144.tsx
+tilesets/Large 256x128/Thick/Tiled Tsx/Overworld - Water - Thick 256x144.tsx
+tilesets/Large 256x128/Tsx/Exterior/Floor_Dry_01-256x128.tsx
+tilesets/Large 256x128/Tsx/Exterior/Floor_Dry_02-256x128.tsx
+tilesets/Large 256x128/Tsx/Exterior/Floor_Elements_01-256x128.tsx
+tilesets/Large 256x128/Tsx/Exterior/Floor_Elements_02-256x128.tsx
+tilesets/Large 256x128/Tsx/Exterior/Floor_Flora_01-256x128.tsx
+tilesets/Large 256x128/Tsx/Exterior/Floor_Flora_02-256x128.tsx
+tilesets/Large 256x128/Tsx/Exterior/Floor_Grass_01-256x128.tsx
+tilesets/Large 256x128/Tsx/Exterior/Floor_Grass_02-256x128.tsx
+tilesets/Large 256x128/Tsx/Exterior/Floor_Ice_01-256x128.tsx
+tilesets/Large 256x128/Tsx/Exterior/Floor_Ice_02-256x128.tsx
+tilesets/Large 256x128/Tsx/Exterior/Floor_Rocky_01-256x128.tsx
+tilesets/Large 256x128/Tsx/Exterior/Floor_Rocky_02-256x128.tsx
+tilesets/Large 256x128/Tsx/Exterior/Floor_Stones_01-256x128.tsx
+tilesets/Large 256x128/Tsx/Exterior/Floor_Stones_02-256x128.tsx
+tilesets/Large 256x128/Tsx/Interior/Floor_Brick_01-256x128.tsx
+tilesets/Large 256x128/Tsx/Interior/Floor_Brick_02-256x128.tsx
+tilesets/Large 256x128/Tsx/Interior/Floor_Grill_01-256x128.tsx
+tilesets/Large 256x128/Tsx/Interior/Floor_Grill_02-256x128.tsx
+tilesets/Large 256x128/Tsx/Interior/Floor_Metal_01-256x128.tsx
+tilesets/Large 256x128/Tsx/Interior/Floor_Metal_02-256x128.tsx
+tilesets/Large 256x128/Tsx/Interior/Floor_Pattern_01-256x128.tsx
+tilesets/Large 256x128/Tsx/Interior/Floor_Pattern_02-256x128.tsx
+tilesets/Large 256x128/Tsx/Interior/Floor_Stone_01-256x128.tsx
+tilesets/Large 256x128/Tsx/Interior/Floor_Stone_02-256x128.tsx
+tilesets/Large 256x128/Tsx/Interior/Floor_Tile_01-256x128.tsx
+tilesets/Large 256x128/Tsx/Interior/Floor_Tile_02-256x128.tsx
+tilesets/Large 256x128/Tsx/Interior/Floor_Wood_01-256x128.tsx
+tilesets/Large 256x128/Tsx/Interior/Floor_Wood_02-256x128.tsx
+ui/config.png
+ui/font-list.fnt
+ui/font-subtitle.fnt
+ui/font-window.fnt
+ui/font.fnt
+ui/inventario.png
+ui/magias.png
+ui/mapa.png
+ui/personagem.png
+ui/profissoes.png
+ui/slots/amulet.png
+ui/slots/armor.png
+ui/slots/backpack.png
+ui/slots/belt.png
+ui/slots/boots.png
+ui/slots/bracelet.png
+ui/slots/helmet.png
+ui/slots/legs.png
+ui/slots/misc.png
+ui/slots/ring.png
+ui/slots/shield.png
+ui/slots/torch.png
+ui/slots/weapon.png
+ui/uiskin.atlas
+ui/uiskin.json
+ui/uiskin.png

@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="32" tileheight="32" infinite="0" nextlayerid="4" nextobjectid="34">
+ <tileset firstgid="1" name="dirt_E" tilewidth="64" tileheight="32" tilecount="64" columns="4">
+  <image source="../assets/tilesets/dirt_E.png" width="256" height="512"/>
+ </tileset>
+ <tileset firstgid="65" name="stoneCorner_E" tilewidth="64" tileheight="32" tilecount="64" columns="4">
+  <image source="../assets/tilesets/stoneCorner_E.png" width="256" height="512"/>
+ </tileset>
+ <tileset firstgid="129" name="stoneCorner_N" tilewidth="64" tileheight="32" tilecount="64" columns="4">
+  <image source="../assets/tilesets/stoneCorner_N.png" width="256" height="512"/>
+ </tileset>
+ <tileset firstgid="193" name="stoneCorner_S" tilewidth="64" tileheight="32" tilecount="64" columns="4">
+  <image source="../assets/tilesets/stoneCorner_S.png" width="256" height="512"/>
+ </tileset>
+ <tileset firstgid="257" name="stoneCorner_W" tilewidth="64" tileheight="32" tilecount="64" columns="4">
+  <image source="../assets/tilesets/stoneCorner_W.png" width="256" height="512"/>
+ </tileset>
+ <tileset firstgid="321" source="../../Messias/mapa/tileset_caverna/crystal03.tsx"/>
+ <tileset firstgid="323" name="shroom_color" tilewidth="32" tileheight="32" tilecount="64" columns="8">
+  <image source="../../Messias/mapa/tileset_caverna/shroom_color.png" width="256" height="256"/>
+ </tileset>
+ <tileset firstgid="387" name="shroom_color2" tilewidth="32" tileheight="32" tilecount="64" columns="8">
+  <image source="../../Messias/mapa/tileset_caverna/shroom_color2.png" width="256" height="256"/>
+ </tileset>
+ <tileset firstgid="451" name="Brick_01_L-256x128" tilewidth="32" tileheight="32" tilecount="32" columns="8">
+  <image source="../assets/tilesets/Textures/Brick/Brick_01_L-256x128.png" width="256" height="128"/>
+ </tileset>
+ <tileset firstgid="483" name="Brick_01_R-256x128" tilewidth="32" tileheight="32" tilecount="32" columns="8">
+  <image source="../assets/tilesets/Textures/Brick/Brick_01_R-256x128.png" width="256" height="128"/>
+ </tileset>
+ <tileset firstgid="515" name="Tile_01_L-256x128" tilewidth="32" tileheight="32" tilecount="32" columns="8">
+  <image source="../assets/tilesets/Textures/Tile/Tile_01_L-256x128.png" width="256" height="128"/>
+ </tileset>
+ <tileset firstgid="547" name="Tile_15-256x128" tilewidth="32" tileheight="32" tilecount="32" columns="8">
+  <image source="../assets/tilesets/Textures/Tile/Tile_15-256x128.png" width="256" height="128"/>
+ </tileset>
+ <tileset firstgid="579" name="Wood_01_L-256x128" tilewidth="32" tileheight="32" tilecount="32" columns="8">
+  <image source="../assets/tilesets/Textures/Wood/Wood_01_L-256x128.png" width="256" height="128"/>
+ </tileset>
+ <tileset firstgid="611" name="Boxed_Stones_Light" tilewidth="32" tileheight="32" tilecount="4" columns="2">
+  <image source="../assets/tilesets/Boxed_Stones_Light.png" width="64" height="64"/>
+ </tileset>
+ <tileset firstgid="615" name="hjm-mushrooms_01" tilewidth="32" tileheight="32" tilecount="1036" columns="37">
+  <image source="../assets/tilesets/hjm-mushrooms_01.png" width="1200" height="900"/>
+ </tileset>
+ <tileset firstgid="1651" name="hjm-mushrooms_02" tilewidth="32" tileheight="32" tilecount="1036" columns="37">
+  <image source="../assets/tilesets/hjm-mushrooms_02.png" width="1200" height="900"/>
+ </tileset>
+ <tileset firstgid="2687" name="hjm-mushrooms_03" tilewidth="32" tileheight="32" tilecount="1036" columns="37">
+  <image source="../assets/tilesets/hjm-mushrooms_03.png" width="1200" height="900"/>
+ </tileset>
+ <tileset firstgid="3723" name="hjm-mushrooms_04" tilewidth="32" tileheight="32" tilecount="1036" columns="37">
+  <image source="../assets/tilesets/hjm-mushrooms_04.png" width="1200" height="900"/>
+ </tileset>
+ <tileset firstgid="4759" name="hjm-mushrooms_05" tilewidth="32" tileheight="32" tilecount="1036" columns="37">
+  <image source="../assets/tilesets/hjm-mushrooms_05.png" width="1200" height="900"/>
+ </tileset>
+ <tileset firstgid="5795" name="Torch Animated" tilewidth="32" tileheight="32" tilecount="32" columns="8">
+  <image source="../assets/tilesets/Torch Animated.png" width="256" height="128"/>
+ </tileset>
+ <layer id="1" name="piso" width="30" height="20">
+  <data encoding="csv">
+49,0,50,0,51,0,52,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+53,0,54,0,54,0,56,0,52,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+57,0,58,0,54,0,54,0,51,0,52,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,62,0,58,0,54,0,55,0,56,0,52,0,0,302,0,303,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,62,0,58,0,54,0,55,0,56,305,0,306,0,307,0,308,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,62,0,58,0,59,238,60,247,243,243,243,311,0,312,0,175,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,62,241,59,242,0,243,243,247,243,182,177,182,0,179,0,180,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,245,0,246,0,247,243,247,114,182,0,182,0,183,0,184,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,249,0,250,0,182,182,114,182,115,115,115,115,187,0,188,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,254,0,117,0,118,0,119,182,182,191,191,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,122,0,123,0,124,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,126,0,127,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="3" name="objetos" width="30" height="20">
+  <data encoding="csv">
+321,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+322,321,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,322,0,321,0,0,0,0,0,0,0,0,0,0,0,0,1031,1032,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,322,0,321,0,0,0,0,0,0,0,0,0,0,1068,1069,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,322,0,321,0,0,0,0,0,0,0,0,1105,1106,0,5795,5796,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,322,0,0,0,0,0,0,0,0,0,0,0,5803,5804,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,321,0,0,0,0,0,0,0,0,0,0,0,0,0,1370,1371,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,322,0,0,5795,5796,0,0,0,0,0,0,0,0,0,1407,1408,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,5803,5804,0,0,0,0,0,0,5795,5796,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5803,5804,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="2" name="mascara_luz">
+  <object id="1" name="player_spawn" x="144" y="50">
+   <properties>
+    <property name="direcao" value="baixo"/>
+    <property name="id_spawn" type="int" value="1"/>
+    <property name="mapa_destino" value="ilha_tutorial.tmx"/>
+    <property name="tipo" value="spawn"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="2" name="cristal_verde" x="36" y="51.3333">
+   <properties>
+    <property name="cor" value="0,255,0"/>
+    <property name="intensidade" type="float" value="2"/>
+    <property name="raio" type="float" value="3"/>
+    <property name="suave" type="bool" value="true"/>
+    <property name="tipo" value="luz_verde"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="11" name="tocha" x="415" y="277">
+   <properties>
+    <property name="cor" value="255,140,0"/>
+    <property name="intensidade" type="float" value="1"/>
+    <property name="raio" type="float" value="3"/>
+    <property name="suave" type="bool" value="true"/>
+    <property name="tipo" value="luz_tocha"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="27" name="cristal_verde" x="77.3333" y="88">
+   <properties>
+    <property name="cor" value="0,255,0"/>
+    <property name="intensidade" type="float" value="2"/>
+    <property name="raio" type="float" value="3"/>
+    <property name="suave" type="bool" value="true"/>
+    <property name="tipo" value="luz_verde"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="28" name="cristal_verde" x="136" y="118.667">
+   <properties>
+    <property name="cor" value="0,255,0"/>
+    <property name="intensidade" type="float" value="2"/>
+    <property name="raio" type="float" value="3"/>
+    <property name="suave" type="bool" value="true"/>
+    <property name="tipo" value="luz_verde"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="29" name="cristal_verde" x="200" y="149.333">
+   <properties>
+    <property name="cor" value="0,255,0"/>
+    <property name="intensidade" type="float" value="2"/>
+    <property name="raio" type="float" value="3"/>
+    <property name="suave" type="bool" value="true"/>
+    <property name="tipo" value="luz_verde"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="30" name="cristal_verde" x="264" y="181.333">
+   <properties>
+    <property name="cor" value="0,255,0"/>
+    <property name="intensidade" type="float" value="2"/>
+    <property name="raio" type="float" value="3"/>
+    <property name="suave" type="bool" value="true"/>
+    <property name="tipo" value="luz_verde"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="31" name="cristal_verde" x="328" y="248">
+   <properties>
+    <property name="cor" value="0,255,0"/>
+    <property name="intensidade" type="float" value="2"/>
+    <property name="raio" type="float" value="3"/>
+    <property name="suave" type="bool" value="true"/>
+    <property name="tipo" value="luz_verde"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="32" name="tocha" x="669.333" y="306.667">
+   <properties>
+    <property name="cor" value="255,140,0"/>
+    <property name="intensidade" type="float" value="1"/>
+    <property name="raio" type="float" value="3"/>
+    <property name="suave" type="bool" value="true"/>
+    <property name="tipo" value="luz_tocha"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="33" name="tocha" x="641.333" y="178.667">
+   <properties>
+    <property name="cor" value="255,140,0"/>
+    <property name="intensidade" type="float" value="1"/>
+    <property name="raio" type="float" value="3"/>
+    <property name="suave" type="bool" value="true"/>
+    <property name="tipo" value="luz_tocha"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+</map>

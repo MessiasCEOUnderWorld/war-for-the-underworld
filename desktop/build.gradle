@@ -1,0 +1,71 @@
+apply plugin: 'java'
+apply plugin: 'application'
+
+mainClassName = 'com.underworld.DesktopLauncher'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17) // ajuste se usar outra versão
+    }
+}
+
+dependencies {
+    implementation project(':core')
+
+    // Backend e natives do desktop
+    implementation "com.badlogicgames.gdx:gdx-backend-lwjgl:$gdxVersion"
+    implementation "com.badlogicgames.gdx:gdx-platform:$gdxVersion:natives-desktop"
+
+    // FreeType (core + natives desktop)
+    implementation "com.badlogicgames.gdx:gdx-freetype:$gdxVersion"
+    implementation "com.badlogicgames.gdx:gdx-freetype-platform:$gdxVersion:natives-desktop"
+
+    // Driver JDBC do PostgreSQL
+    implementation "org.postgresql:postgresql:42.7.3"
+}
+
+// Inclui a pasta de assets que está na raiz do projeto
+sourceSets.main.resources.srcDirs += [file("../assets")]
+
+// Garante que a pasta seja empacotada dentro do JAR como "assets/"
+processResources {
+    from("../assets") {
+        into "assets"
+    }
+}
+
+// Tarefa para gerar um JAR executável com todas as dependências
+tasks.register('fatJar', Jar) {
+    archiveBaseName.set('desktop')
+    archiveVersion.set('1.0.0')
+    duplicatesStrategy = DuplicatesStrategy.INCLUDE
+    manifest {
+        attributes 'Main-Class': mainClassName
+    }
+    from {
+        configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) }
+    }
+    from sourceSets.main.output
+
+    // força incluir a pasta assets da raiz
+    from("../assets") {
+        into "assets"
+    }
+}
+
+// Garante que o core e os assets sejam processados antes do fatJar
+tasks.named("fatJar") {
+    dependsOn(":core:build")
+    dependsOn(processResources)
+}
+
+// Força todas as dependências do LibGDX a usarem a mesma versão
+configurations.all {
+    resolutionStrategy {
+        force "com.badlogicgames.gdx:gdx:$gdxVersion"
+        force "com.badlogicgames.gdx:gdx-freetype:$gdxVersion"
+        force "com.badlogicgames.gdx:gdx-backend-lwjgl:$gdxVersion"
+        force "com.badlogicgames.gdx:gdx-platform:$gdxVersion:natives-desktop"
+        force "com.badlogicgames.gdx:gdx-freetype-platform:$gdxVersion:natives-desktop"
+    }
+}

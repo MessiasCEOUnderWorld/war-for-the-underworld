@@ -1,0 +1,27 @@
+gera o .jar com:
+
+gradlew clean
+gradlew desktop:fatJar
+gradlew clean desktop:fatJar
+
+o comando para rodar o jogo é simplesmente:
+
+java -jar desktop/build/libs/desktop-1.0.0.jar
+
+
+
+
+AbstractWindow.java
+HUDController.java
+HudFixaRenderer.java
+MenuButton.java
+MenuHudRenderer.java
+MiniHudRenderer.java
+TooltipManager.java
+TooltipWindow.java
+eai tenho tbm
+CharacterAttributes.java
+CharacterHeader.java
+CharacterMenu.java
+CharacterPanel.java
+CharacterStatsBlock.java

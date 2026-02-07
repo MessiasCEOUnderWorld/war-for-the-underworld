@@ -1,0 +1,573 @@
+{
+  "com.badlogic.gdx.graphics.g2d.BitmapFont": {
+    "default": {
+      "file": "font.fnt"
+    },
+    "font": {
+      "file": "font.fnt"
+    },
+    "list": {
+      "file": "font-list.fnt"
+    },
+    "subtitle": {
+      "file": "font-subtitle.fnt"
+    },
+    "window": {
+      "file": "font-window.fnt"
+    }
+  },
+  "com.badlogic.gdx.graphics.Color": {
+    "black": {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 1
+    },
+    "dark_gray": {
+      "r": 0.3,
+      "g": 0.3,
+      "b": 0.3,
+      "a": 1
+    },
+    "medium_gray": {
+      "r": 0.5,
+      "g": 0.5,
+      "b": 0.5,
+      "a": 1
+    },
+    "light_gray": {
+      "r": 0.8,
+      "g": 0.8,
+      "b": 0.8,
+      "a": 1
+    },
+    "text_dark": {
+      "r": 0.1,
+      "g": 0.1,
+      "b": 0.1,
+      "a": 1
+    },
+    "text_light": {
+      "r": 0.9,
+      "g": 0.9,
+      "b": 0.9,
+      "a": 1
+    },
+    "disabled": {
+      "r": 0.23137255,
+      "g": 0.24705882,
+      "b": 0.25882354,
+      "a": 1
+    },
+    "highlight": {
+      "r": 0.19215687,
+      "g": 0.6627451,
+      "b": 0.95686275,
+      "a": 1
+    },
+    "message": {
+      "r": 0.44313726,
+      "g": 0.47843137,
+      "b": 0.5372549,
+      "a": 1
+    },
+    "split": {
+      "r": 0.44313726,
+      "g": 0.47843137,
+      "b": 0.5372549,
+      "a": 1
+    },
+    "white": {
+      "r": 1,
+      "g": 1,
+      "b": 1,
+      "a": 1
+    },
+    "red": {
+      "r": 0.8,
+      "g": 0.2,
+      "b": 0.2,
+      "a": 1
+    },
+    "gray": {
+      "r": 0.5,
+      "g": 0.5,
+      "b": 0.5,
+      "a": 1
+    },
+    "up": {
+      "r": 0.1,
+      "g": 0.1,
+      "b": 0.1,
+      "a": 1
+    },
+    "over": {
+      "r": 0.3,
+      "g": 0.3,
+      "b": 0.3,
+      "a": 1
+    },
+    "down": {
+      "r": 0.3,
+      "g": 0,
+      "b": 0,
+      "a": 1
+    },
+    "checked": {
+      "r": 0.3,
+      "g": 0,
+      "b": 0,
+      "a": 1
+    },
+    "checkedOver": {
+      "r": 0.4,
+      "g": 0,
+      "b": 0,
+      "a": 1
+    },
+    "background": {
+      "r": 0.2,
+      "g": 0.2,
+      "b": 0.2,
+      "a": 1
+    },
+    "selection": {
+      "r": 0.3,
+      "g": 0,
+      "b": 0,
+      "a": 1
+    },
+    "semiTransparent": {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 0.6
+    },
+    "font": "white",
+    "fontOver": "white",
+    "fontDown": "gray",
+    "fontChecked": "white",
+    "fontCheckedOver": "white",
+    "fontDisabled": "gray"
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.Skin$TintedDrawable": {
+    "split": {
+      "name": "white",
+      "color": "split"
+    },
+    "black": {
+      "name": "white",
+      "color": "black"
+    },
+    "highlight": {
+      "name": "white",
+      "color": "highlight"
+    },
+    "textfield_bg": {
+      "name": "white",
+      "color": "dark_gray"
+    },
+    "textfield_focused": {
+      "name": "white",
+      "color": "medium_gray"
+    },
+    "description_bg": {
+      "name": "white",
+      "color": "dark_gray"
+    },
+    "buttonUp": {
+      "name": "rect",
+      "color": "up"
+    },
+    "buttonOver": {
+      "name": "rect",
+      "color": "over"
+    },
+    "buttonDown": {
+      "name": "rect",
+      "color": "down"
+    },
+    "buttonDisabled": {
+      "name": "rect",
+      "color": "disabled"
+    },
+    "buttonChecked": {
+      "name": "rect",
+      "color": "checked"
+    },
+    "buttonCheckedOver": {
+      "name": "rect",
+      "color": "checkedOver"
+    },
+    "checkBoxOn": {
+      "name": "check-on",
+      "color": "up"
+    },
+    "checkBoxOff": {
+      "name": "check",
+      "color": "up"
+    },
+    "checkBoxOver": {
+      "name": "check",
+      "color": "over"
+    },
+    "checkBoxOnDisabled": {
+      "name": "check-on",
+      "color": "disabled"
+    },
+    "checkBoxOffDisabled": {
+      "name": "check",
+      "color": "disabled"
+    },
+    "icon": {
+      "name": "check-on",
+      "color": "font"
+    },
+    "selection": {
+      "name": "dot",
+      "color": "selection"
+    },
+    "list": {
+      "name": "rect",
+      "color": "background"
+    },
+    "tooltip": {
+      "name": "rect",
+      "color": "up"
+    },
+    "window": {
+      "name": "rect",
+      "color": "background"
+    },
+    "windowResize": {
+      "name": "window-resize",
+      "color": "background"
+    },
+    "windowBorder": {
+      "name": "window-border",
+      "color": "background"
+    },
+    "alpha": {
+      "name": "dot",
+      "color": "semiTransparent"
+    },
+    "treeMinus": {
+      "name": "rect",
+      "color": "highlight"
+    },
+    "treePlus": {
+      "name": "rect",
+      "color": "highlight"
+    },
+    "treeOver": {
+      "name": "rect",
+      "color": "highlight"
+    },
+    "tree": {
+      "name": "rect",
+      "color": "highlight"
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.utils.TiledDrawable": {
+    "progress-bar-knob-t": {
+      "region": "progress-bar-knob",
+      "minWidth": 0,
+      "minHeight": 5
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.Button$ButtonStyle": {
+    "default": {
+      "up": "button-normal",
+      "down": "button-normal-pressed",
+      "over": "button-normal-over",
+      "focused": "button-normal-over"
+    },
+    "spinner-up": {
+      "up": "spinner-up",
+      "down": "spinner-up-pressed",
+      "over": "spinner-up-over"
+    },
+    "spinner-down": {
+      "up": "spinner-down",
+      "down": "spinner-down-pressed",
+      "over": "spinner-down-over"
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.CheckBox$CheckBoxStyle": {
+    "default": {
+      "checkboxOn": "checkbox-selected",
+      "checkboxOff": "checkbox",
+      "checkboxOnOver": "checkbox-selected-over",
+      "checkboxOver": "checkbox-over",
+      "font": "font",
+      "fontColor": "text_light"
+    },
+    "radio": {
+      "checkboxOn": "radio-selected",
+      "checkboxOff": "radio",
+      "checkboxOnOver": "radio-selected-over",
+      "checkboxOver": "radio-over",
+      "font": "font",
+      "fontColor": "text_light"
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.ImageButton$ImageButtonStyle": {
+    "default": {
+      "up": "button-normal",
+      "down": "button-normal-pressed",
+      "over": "button-normal-over",
+      "focused": "button-normal-over"
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.ImageTextButton$ImageTextButtonStyle": {
+    "default": {
+      "font": "font",
+      "fontColor": "text_light",
+      "up": "button-normal",
+      "down": "button-normal-pressed",
+      "over": "button-normal-over",
+      "focused": "button-normal-pressed"
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.Label$LabelStyle": {
+    "default": {
+      "font": "default",
+      "fontColor": "text_light"
+    },
+    "window": {
+      "font": "window",
+      "fontColor": "text_light"
+    },
+    "list": {
+      "font": "list",
+      "fontColor": "text_light"
+    },
+    "subtitle": {
+      "font": "subtitle",
+      "fontColor": "text_light"
+    },
+    "title": {
+      "font": "window",
+      "fontColor": "white"
+    },
+    "description": {
+      "font": "default",
+      "fontColor": "text_light"
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.List$ListStyle": {
+    "default": {
+      "font": "list",
+      "fontColorSelected": "white",
+      "fontColorUnselected": "text_light",
+      "selection": "selection",
+      "background": "list"
+    },
+    "list-nobg": {
+      "font": "list",
+      "fontColorSelected": "white",
+      "fontColorUnselected": "text_light",
+      "selection": "selection"
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.ProgressBar$ProgressBarStyle": {
+    "default-horizontal": {
+      "background": "progress-bar-square",
+      "knobBefore": "progress-bar-square-knob"
+    },
+    "default-vertical": {
+      "background": "progress-bar-square",
+      "knobBefore": "progress-bar-square-knob"
+    },
+    "curved": {
+      "background": "progress-bar",
+      "knobBefore": "progress-bar-knob-t"
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.ScrollPane$ScrollPaneStyle": {
+    "default": {
+      "hScrollKnob": "scrollbar",
+      "vScrollKnob": "scrollbar"
+    },
+    "list": {
+      "background": "list",
+      "hScrollKnob": "scrollbar",
+      "vScrollKnob": "scrollbar"
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.SelectBox$SelectBoxStyle": {
+    "default": {
+      "font": "font",
+      "fontColor": "text_light",
+      "background": "select-box",
+      "scrollStyle": "list",
+      "listStyle": "list-nobg",
+      "backgroundOpen": "select-box-open"
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.Slider$SliderStyle": {
+    "default-horizontal": {
+      "knobOver": "slider-knob-over",
+      "knobDown": "slider-knob-over",
+      "background": "progress-bar-square",
+      "knob": "slider-knob"
+    },
+    "default-vertical": {
+      "knobOver": "slider-knob-over",
+      "knobDown": "slider-knob-over",
+      "background": "progress-bar-square",
+      "knob": "slider-knob"
+    },
+    "curved": {
+      "knobOver": "slider-knob-over",
+      "knobDown": "slider-knob-over",
+      "background": "slider",
+      "knob": "slider-knob"
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.SplitPane$SplitPaneStyle": {
+    "default-horizontal": {
+      "handle": "split"
+    },
+    "default-vertical": {
+      "handle": "split"
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.TextButton$TextButtonStyle": {
+    "default": {
+      "font": "default",
+      "up": "buttonUp",
+      "down": "buttonDown",
+      "over": "buttonOver",
+      "disabled": "buttonDisabled",
+      "fontColor": "text_light",
+      "overFontColor": "white",
+      "downFontColor": "gray",
+      "disabledFontColor": "fontDisabled",
+      "pressedOffsetY": -1,
+      "pressedOffsetX": 1
+    },
+    "toggle": {
+      "up": "buttonUp",
+      "over": "buttonOver",
+      "down": "buttonDown",
+      "checked": "buttonChecked",
+      "checkedOver": "buttonCheckedOver",
+      "disabled": "buttonDisabled",
+      "font": "default",
+      "fontColor": "text_light",
+      "overFontColor": "white",
+      "downFontColor": "gray",
+      "disabledFontColor": "fontDisabled",
+      "checkedFontColor": "white",
+      "checkedOverFontColor": "white",
+      "pressedOffsetY": -1,
+      "pressedOffsetX": 1
+    },
+    "text": {
+      "font": "default",
+      "fontColor": "text_light",
+      "overFontColor": "white",
+      "downFontColor": "gray",
+      "disabledFontColor": "disabled",
+      "pressedOffsetY": -1,
+      "pressedOffsetX": 1
+    },
+    "textToggle": {
+      "font": "default",
+      "fontColor": "text_light",
+      "overFontColor": "white",
+      "downFontColor": "gray",
+      "disabledFontColor": "disabled",
+      "checkedFontColor": "white",
+      "checkedOverFontColor": "white",
+      "pressedOffsetY": -1,
+      "pressedOffsetX": 1
+    },
+    "confirmStyle": {
+      "font": "default",
+      "up": "buttonUp",
+      "down": "buttonDown",
+      "over": "buttonOver",
+      "fontColor": "white"
+    },
+    "backStyle": {
+      "font": "default",
+      "up": "buttonUp",
+      "down": "buttonDown",
+      "over": "buttonOver",
+      "fontColor": "red"
+    },
+    "icon": {
+      "up": "icon",
+      "down": "icon",
+      "over": "icon"
+    },
+    "icon-selected": {
+      "up": "buttonChecked",
+      "down": "buttonChecked",
+      "over": "buttonChecked"
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.TextField$TextFieldStyle": {
+    "spinner": {
+      "font": "font",
+      "fontColor": "text_dark",
+      "disabledFontColor": "disabled",
+      "background": "spinner-textfield",
+      "focusedBackground": "spinner-textfield-selected",
+      "cursor": "black",
+      "selection": "highlight",
+      "messageFont": "font",
+      "messageFontColor": "message"
+    },
+    "default": {
+      "font": "default",
+      "messageFont": "default",
+      "fontColor": "text_dark",
+      "focusedFontColor": "text_dark",
+      "disabledFontColor": "gray",
+      "messageFontColor": "gray",
+      "background": "textfield_bg",
+      "focusedBackground": "textfield_focused",
+      "disabledBackground": "textfield_bg",
+      "cursor": "black",
+      "selection": "highlight"
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.TextTooltip$TextTooltipStyle": {
+    "default": {
+      "label": "default",
+      "background": "list"
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.Touchpad$TouchpadStyle": {
+    "default": {
+      "background": "list",
+      "knob": "slider-knob"
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.Tree$TreeStyle": {
+    "default": {
+      "minus": "treeMinus",
+      "plus": "treePlus",
+      "selection": "selection",
+      "over": "treeOver",
+      "background": "tree"
+    },
+    "background": {
+      "background": "tree",
+      "minus": "treeMinus",
+      "plus": "treePlus",
+      "selection": "selection",
+      "over": "treeOver"
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.Window$WindowStyle": {
+    "default": {
+      "background": "window",
+      "titleFont": "window",
+      "titleFontColor": "text_light"
+    }
+  }
+}

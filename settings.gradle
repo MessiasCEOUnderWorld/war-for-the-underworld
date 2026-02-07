@@ -1,0 +1,20 @@
+plugins {
+    // Permite que o Gradle baixe automaticamente a JDK correta
+    id("org.gradle.toolchains.foojay-resolver-convention") version "0.9.0"
+}
+
+// Nome do projeto raiz (aparece no IntelliJ/Gradle)
+rootProject.name = "UnderWorld-Alpha"
+
+// Subprojetos incluídos
+include 'core'
+include 'desktop'
+include 'shared'
+include 'server'
+
+// Inclua apenas se realmente for usar
+include 'lwjgl3'
+include 'lwjgl2'
+include 'html'
+include 'headless'
+include 'teavm'

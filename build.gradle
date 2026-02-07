@@ -1,0 +1,69 @@
+buildscript {
+    repositories {
+        mavenCentral()
+        gradlePluginPortal()
+        mavenLocal()
+        google()
+        // Sonatype snapshots
+        maven { url 'https://s01.oss.sonatype.org/content/repositories/snapshots/' }
+        maven { url 'https://oss.sonatype.org/content/repositories/snapshots/' }
+        // JitPack para libs do Tommy Ettinger e outros forks
+        maven { url 'https://jitpack.io' }
+        // TeaVM
+        maven { url 'https://teavm.org/maven/repository/' }
+    }
+    dependencies {
+        classpath "io.freefair.gradle:lombok-plugin:8.14"
+    }
+}
+
+allprojects {
+    apply plugin: 'eclipse'
+    apply plugin: 'idea'
+
+    idea {
+        module {
+            outputDir file('build/classes/java/main')
+            testOutputDir file('build/classes/java/test')
+        }
+    }
+}
+
+configure(subprojects) {
+    apply plugin: 'java-library'
+    apply plugin: 'io.freefair.lombok'
+    sourceCompatibility = 17
+
+    tasks.register('generateAssetList') {
+        inputs.dir("${project.rootDir}/assets/")
+        File assetsFolder = new File("${project.rootDir}/assets/")
+        File assetsFile = new File(assetsFolder, "assets.txt")
+        assetsFile.delete()
+        fileTree(assetsFolder).collect { assetsFolder.relativePath(it) }.sort().each {
+            assetsFile.append(it + "\n")
+        }
+    }
+    processResources.dependsOn 'generateAssetList'
+
+    compileJava {
+        options.incremental = true
+    }
+}
+
+subprojects {
+    version = "$projectVersion"
+    ext.appName = 'UnderWorld MMORPG'
+    repositories {
+        mavenCentral()
+        mavenLocal()
+        // Sonatype snapshots
+        maven { url 'https://s01.oss.sonatype.org/content/repositories/snapshots/' }
+        maven { url 'https://oss.sonatype.org/content/repositories/snapshots/' }
+        // JitPack para libs do Tommy Ettinger
+        maven { url 'https://jitpack.io' }
+        // TeaVM
+        maven { url 'https://teavm.org/maven/repository/' }
+    }
+}
+
+eclipse.project.name = 'UnderWorld MMORPG' + '-parent'

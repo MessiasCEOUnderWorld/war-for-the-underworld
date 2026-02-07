@@ -1,0 +1,195 @@
+Listagem de caminhos de pasta
+O n£mero de s‚rie do volume ‚ 96FD-43CE
+C:.
+|   estrutura.txt
+|   Log de erros.txt
+|   Main.java
+|   revisao.txt
+|   
++---auth
+|       AuthFlow.java
+|       AuthUtils.java
+|       UIComponents.java
+|       
++---chat
+|       ChatManager.java
+|       
++---client
+|   \---net
++---config
+|       ConfigManager.java
+|       ConfigState.java
+|       
++---controls
+|       Controls.java
+|       
++---core
+|       Inicializacao.java
+|       
++---data
+|   |   ClassesData.java
+|   |   FactionsData.java
+|   |   PlayerEntity.java
+|   |   RacesData.java
+|   |   Usuario.java
+|   |   
+|   \---classes
+|           ArqueiroData.java
+|           Atributos.java
+|           ClassUtilsClient.java
+|           GuerreiroData.java
+|           MagoData.java
+|           
++---db
+|       DatabaseManager.java
+|       
++---game
+|   |   Assets.java
+|   |   Camera2D.java
+|   |   CharacterCreator.java
+|   |   ConfigMenu.java
+|   |   Dialog.java
+|   |   Effects.java
+|   |   GameFlow.java
+|   |   Interactions.java
+|   |   LightUtils.java
+|   |   MapScreen.java
+|   |   QuestMenu.java
+|   |   TransitionScreen.java
+|   |   UnderWorldGame.java
+|   |   
+|   +---character
+|   |       CharacterInteractions.java
+|   |       CharacterLoader.java
+|   |       CharacterManagementScreen.java
+|   |       
+|   +---entities
+|   |   |   Entities.java
+|   |   |   
+|   |   +---jogador
+|   |   |       Jogador.java
+|   |   |       
+|   |   +---monstro
+|   |   |       Boss.java
+|   |   |       Monstro.java
+|   |   |       
+|   |   \---npc
+|   |           NPC.java
+|   |           
+|   +---hud
+|   |   |   AbstractWindow.java
+|   |   |   HUDController.java
+|   |   |   HudFixaRenderer.java
+|   |   |   InteractionHUD.java
+|   |   |   InteractionHUDRenderer.java
+|   |   |   MenuButton.java
+|   |   |   MenuHudRenderer.java
+|   |   |   MiniHudRenderer.java
+|   |   |   TooltipManager.java
+|   |   |   TooltipWindow.java
+|   |   |   
+|   |   \---windows
+|   |           CharacterWindow.java
+|   |           ClassSkillsWindow.java
+|   |           EquipmentWindow.java
+|   |           HudWindow.java
+|   |           InventoryWindow.java
+|   |           MapWindow.java
+|   |           PetsMountsWindow.java
+|   |           ProfessionWindow.java
+|   |           QuestLogWindow.java
+|   |           RaceSkillsWindow.java
+|   |           
+|   +---interactions
+|   |       InteractionApiClient.java
+|   |       InteractionController.java
+|   |       InteractionDetectorClient.java
+|   |       InteractionManagerClient.java
+|   |       InteractionTargetClient.java
+|   |       
+|   +---magic
+|   |       ArcherSpellsClientData.java
+|   |       MageSpellsClientData.java
+|   |       SpellUtilsClient.java
+|   |       WarriorSpellsClientData.java
+|   |       
+|   +---map
+|   +---network
+|   |       GameServerAPI.java
+|   |       WebSocketManager.java
+|   |       
+|   +---scripts
+|   +---systems
+|   |       SpellUnlockSystem.java
+|   |       
+|   +---tutorial
+|   |       TutorialManager.java
+|   |       
+|   +---ui
+|   |   |   AssetLoader.java
+|   |   |   ChatWindow.java
+|   |   |   UIDrawUtils.java
+|   |   |   
+|   |   \---character
+|   |           CharacterAttributes.java
+|   |           CharacterHeader.java
+|   |           CharacterMenu.java
+|   |           CharacterPanel.java
+|   |           CharacterStatsBlock.java
+|   |           
+|   \---utils
++---mmo
+|       UnderWorldGame.gwt.xml
+|       
++---model
+|       Personagem.java
+|       
++---screens
+|       CriacaoPersonagemScreen.java
+|       EdicaoPersonagemScreen.java
+|       FirstScreen.java
+|       LoginScreen.java
+|       LoopPrincipal.java
+|       MenuPrincipalScreen.java
+|       RegisterScreen.java
+|       SettingsMenuScreen.java
+|       
++---services
+|       ApiClient.java
+|       AuthService.java
+|       CharacterService.java
+|       RegisterService.java
+|       
++---sound
+|       SoundManager.java
+|       
++---ui
+|   |   CriacaoComponentes.java
+|   |   CriacaoEstilo.java
+|   |   EdicaoComponentes.java
+|   |   EdicaoEstilo.java
+|   |   LoginComponentes.java
+|   |   LoginEstilo.java
+|   |   RegistroComponentes.java
+|   |   RegistroEstilo.java
+|   |   UIStyle.java
+|   |   
+|   +---core
+|   |       GameMenu.java
+|   |       MenuManager.java
+|   |       MenuPause.java
+|   |       MenuState.java
+|   |       
+|   \---menus
+|           MainMenu.java
+|           MenuEsc.java
+|           
+\---utils
+        AssetsLoader.java
+        Configuracoes.java
+        DisplayUtils.java
+        DrawUtils.java
+        LoginUtils.java
+        MapLoader.java
+        PosicaoUtils.java
+        
